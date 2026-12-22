@@ -1,0 +1,15 @@
+# BIOS files belong to ASUS; raw logs can contain personal data
+*.[0-9][0-9][0-9]
+*.bin
+*.dsl
+*.evtx
+*.ko
+*.o
+*.mod*
+*.log
+ec-*.txt
+freeze-report-*.txt
+*-backup.json
+__pycache__/
+Module.symvers
+modules.order
