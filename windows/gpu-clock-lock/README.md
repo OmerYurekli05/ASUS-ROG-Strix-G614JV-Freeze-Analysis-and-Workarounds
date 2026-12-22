@@ -1,6 +1,8 @@
 # Windows: GPU clock lock
 
-**Result: not enough on its own.** There was no freeze for the first 5.5 days. After that, 9 unclean shutdowns were recorded while the GPU was at the locked values ([logs](../../docs/logs.md)).
+**Result: far fewer freezes, but not a full fix.** The owner estimates about 90% fewer: where there were 100 freezes, about 10 remain. The records show a drop of [about 79–91%](../../docs/logs.md#how-much-did-the-gpu-clock-lock-help-on-windows).
+
+There was no freeze for the first 5.5 days. After that, 9 unclean shutdowns were recorded while the GPU was at the locked values ([logs](../../docs/logs.md)).
 
 ## How was it found?
 

@@ -26,7 +26,7 @@ Data: [windows-last-samples.csv](../data/windows-last-samples.csv)
 - There are 17 unclean-shutdown reports, 15 of them with measurements.
 - All have bugcheck code 0, so there was no blue screen.
 - The GPU clock lock was enabled on 2026-10-21. In 9 later reports, the last sample is at most 8 minutes before the next boot. **In all nine, the GPU was running at the locked values.** One of them also has a power-button record.
-- So the clock lock was not enough on Windows.
+- So the clock lock does not stop the freezes completely on Windows.
 - The charger was connected and the battery at 100% in every report. The same is true for all 11,784 samples outside the freezes, so this does not point to a cause.
 
 Two rows have inconsistent clocks: at 11-05 12:19 and 11-11 23:34 the last sample appears to be after the boot. At 10-29 13:41, 11-12 17:36 and 11-24 the last sample is very old. None of these rows are counted in the 9 above.
@@ -45,6 +45,21 @@ Two rows have inconsistent clocks: at 11-05 12:19 and 11-11 23:34 the last sampl
 - 102 sessions ended normally, about 181 hours in total. 23 of them were longer than 3 hours.
 - About 127 hours passed without a problem between 11-24 and 12-20, then it happened twice in two days. A long quiet period does not mean it is fixed.
 - There is no fixed "freezes after X hours" pattern.
+
+## How much did the GPU clock lock help on Windows?
+
+| Period | Unclean shutdowns | Per day | Change |
+|---|---|---|---|
+| Before the lock, 10-16 to 10-21 | 7 in 5 days | 1.40 | – |
+| After the lock, 10-21 to 12-22 | 18 in 62 days | 0.29 | about 79% fewer |
+| Only the later part, 11-14 to 12-22 | 5 in 38 days | 0.13 | about 91% fewer |
+
+The owner's own estimate is about 90%. These numbers are rough:
+
+- They count calendar days, not hours of use. Ubuntu was also used in the later period, so Windows ran less.
+- The period before the lock is short.
+- Other settings were changed too.
+- The logs confirm the locked values up to 11-12. The later event log does not record GPU clocks.
 
 ## Causes that were ruled out or became less likely
 
