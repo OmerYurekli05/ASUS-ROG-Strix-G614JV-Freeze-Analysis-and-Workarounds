@@ -1,6 +1,6 @@
 # ASUS ROG Strix G16 G614JV: freeze analysis and workarounds
 
-> **The problem is not solved.** These settings are temporary workarounds, not a permanent fix. The freezes stopped on Ubuntu but continue on Windows. The root cause is not proven.
+> **The problem is not solved.** These settings are temporary workarounds, not a permanent fix. On Ubuntu the CPU idle limit looks like it has solved the freezes for now. On Windows they are much rarer with the GPU clock lock, but they continue. The root cause is not proven.
 
 ## The problem
 
@@ -32,8 +32,8 @@ Full list: [specifications](docs/specifications.md)
 |---|---|---|
 | Ubuntu | [GPU clock lock](ubuntu/gpu-clock-lock/README.md) | Not enough on its own |
 | Ubuntu | [PCIe and NVIDIA power saving](ubuntu/pcie-power/README.md) | Not enough on its own |
-| Ubuntu | [**CPU idle limit**](ubuntu/cpu-idle/README.md) | **No freeze of the same type for a month** (about 97 hours) |
-| Windows | [GPU clock lock](windows/gpu-clock-lock/README.md) | Not enough on its own |
+| Ubuntu | [**CPU idle limit**](ubuntu/cpu-idle/README.md) | **Looks solved for now:** no freeze of the same type for a month (about 97 hours) |
+| Windows | [**GPU clock lock**](windows/gpu-clock-lock/README.md) | **About 90% fewer freezes** (owner's estimate; the records show [about 79–91%](docs/logs.md#how-much-did-the-gpu-clock-lock-help-on-windows)). Does not stop them completely |
 | Windows | [`IDLESTATEMAX`](windows/cpu-idle/README.md) | The setting had no effect |
 | Windows | [`IDLEDISABLE`](windows/cpu-idle/README.md) | Not tested yet |
 | Windows | [Intel display settings](windows/display/README.md) | Not shown to help |
