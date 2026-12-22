@@ -1,0 +1,31 @@
+# Windows: GPU clock lock
+
+**Result: not enough on its own.** There was no freeze for the first 5.5 days. After that, 9 unclean shutdowns were recorded while the GPU was at the locked values ([logs](../../docs/logs.md)).
+
+## How was it found?
+
+Two short stalls captured on 2026-10-20 matched this GPU transition:
+
+| | Idle | Full speed |
+|---|---|---|
+| State | P8 | P0 |
+| Clock | 210 MHz | 2370 MHz |
+| PCIe | gen1 | gen4 |
+
+However, a test that forced the same transition 30 times (`gpu-transition-test.ps1`) did not cause a freeze.
+
+## Usage
+
+In an administrator PowerShell:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\gpu-clock-lock.ps1
+```
+
+Undo:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\gpu-clock-lock.ps1 -Remove
+```
+
+The values are for an RTX 4060 Laptop GPU.
