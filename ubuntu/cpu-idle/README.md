@@ -1,6 +1,6 @@
 # Ubuntu: CPU idle limit
 
-**Result: the most effective workaround so far.** No freeze of the same type happened from 2026-11-22 to 2026-12-22 (about 97 hours). Before that it froze four times in one day. It is not proven to be a permanent fix.
+**Result: looks solved for now, and the most effective workaround so far.** No freeze of the same type happened from 2026-11-22 to 2026-12-22 (about 97 hours). Before that it froze four times in one day. It is not proven to be a permanent fix.
 
 ## How was it found?
 
