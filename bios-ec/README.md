@@ -8,6 +8,17 @@ SHA-256: c97275c5345b32f2ded69430fbb5306a63aab075765fc00febbb3c9c823b9051
 
 **No modified BIOS was flashed and nothing was written to the EC.** The file was examined, and the EC log was read twice from the laptop.
 
+## How this was done
+
+The goal was to find the cause of a fault on the owner's own laptop.
+
+- **Read:** the BIOS 334 file published by ASUS, the EC firmware inside it, the laptop's ACPI table (DSDT), and the header of the EC log.
+- **Tools:** our own scripts, REA and Ghidra.
+- **Not done:** no firmware was modified or flashed, nothing was written to the EC, and no security protection was bypassed.
+- **Not included:** the BIOS file, the DSDT and copies of ASUS code. This repository contains only findings, addresses and our own tools.
+
+Rules on reverse engineering differ by country and license. Check the ones that apply to you. This project is not affiliated with ASUS.
+
 ## Findings
 
 | Topic | Finding | Source |
