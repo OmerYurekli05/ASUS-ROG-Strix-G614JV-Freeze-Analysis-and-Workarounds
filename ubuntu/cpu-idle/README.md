@@ -33,3 +33,5 @@ sudo bash limit-cstates.sh --undo
 The script adds `intel_idle.max_cstate=1` to GRUB and applies the limit immediately.
 
 **Cost:** the CPU runs hotter at idle and the battery drains faster.
+
+**Unknown risk:** we do not know whether running the laptop this way for a long time can damage the motherboard or other parts. It was not tested. Use it at your own risk.

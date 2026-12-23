@@ -40,6 +40,8 @@ Full list: [specifications](docs/specifications.md)
 
 ## Before you use anything
 
+> **We do not know whether these workarounds can damage the motherboard or other parts in the long term.** They keep the CPU and GPU in higher power states, so the laptop uses more power and runs hotter. Long-term effects were not tested. Use them at your own risk.
+
 - The scripts were written for this laptop. Check the values on any other model.
 - Every page explains how to undo its change.
 - The laptop runs hotter and the battery drains faster.

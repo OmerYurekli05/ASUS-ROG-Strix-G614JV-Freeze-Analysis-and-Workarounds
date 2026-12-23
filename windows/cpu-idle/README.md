@@ -30,3 +30,5 @@ powercfg /setactive SCHEME_CURRENT
 - The CPU gets clearly hotter. Watch the temperature and undo the setting if it climbs.
 - Task Manager may show the CPU at 100%.
 - Changing the power plan or the G-Helper mode can cancel the setting.
+
+**Unknown risk:** we do not know whether running the laptop this way for a long time can damage the motherboard or other parts. It was not tested. Use it at your own risk.

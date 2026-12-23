@@ -31,3 +31,5 @@ powershell -ExecutionPolicy Bypass -File .\gpu-clock-lock.ps1 -Remove
 ```
 
 The values are for an RTX 4060 Laptop GPU.
+
+**Unknown risk:** we do not know whether running the laptop this way for a long time can damage the motherboard or other parts. It was not tested. Use it at your own risk.
