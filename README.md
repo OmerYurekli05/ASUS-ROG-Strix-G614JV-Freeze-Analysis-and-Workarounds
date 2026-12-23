@@ -68,4 +68,18 @@ Full list: [specifications](docs/specifications.md)
 
 All repositories and websites used: [REFERENCES.md](REFERENCES.md)
 
-Code and documents are under the [MIT](LICENSE) license. The `bios-ec/reader` folder is under [GPL-2.0](bios-ec/reader/COPYING). The BIOS file belongs to ASUS and is not included.
+| Part | License |
+|---|---|
+| Code, data and the commands in the documents | [MIT](LICENSE) |
+| Documents and images | [CC BY 4.0](LICENSE-DOCS) |
+| Everything in `bios-ec/reader` | [GPL-2.0](bios-ec/reader/COPYING) |
+
+The BIOS file belongs to ASUS and is not included.
+
+### Please link back
+
+**If you use this work, please link to this repository.** For the documents and images, CC BY 4.0 requires you to give credit, link to the license and say if you made changes. For the code, the link is a request; the MIT license requires you to keep the copyright and license notice.
+
+You can use this text:
+
+> Based on "ASUS ROG Strix G16 G614JV: freeze analysis and workarounds" by OmerYurekli05, https://github.com/OmerYurekli05/ASUS-ROG-Strix-G614JV-Freeze-Analysis-and-Workarounds, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
