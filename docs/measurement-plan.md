@@ -6,7 +6,7 @@ Change **one thing** at a time. Otherwise it is impossible to tell what helped.
 
 | Order | Test | Status |
 |---|---|---|
-| 1 | `IDLEDISABLE` on Windows ([commands](../windows/cpu-idle/README.md)) | Not done |
+| 1 | [Protection mode](../windows/protection-mode/README.md) on Windows (deep sleep and turbo off) | Temperature test passed; long trial began on 2026-12-25 |
 | 2 | Grounded wall socket | Not done |
 | 3 | Use without devices powered over USB-C | Not done |
 | 4 | MemTest86, at least one full pass | Not done |

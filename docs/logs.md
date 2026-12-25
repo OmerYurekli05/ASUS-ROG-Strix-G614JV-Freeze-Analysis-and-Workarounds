@@ -41,10 +41,24 @@ Two rows have inconsistent clocks: at 11-05 12:19 and 11-11 23:34 the last sampl
 | 12-20 10:39 | 10:42 | 3 min |
 | 12-21 09:53 | 13:19 | 3 h 25 min |
 
-- All have bugcheck code 0, and there is no hardware error record (WHEA).
+- All have bugcheck code 0, and there is no hardware error record (WHEA) at the time of a freeze. Two informational WHEA records exist from 11-15; their meaning is not known.
 - 102 sessions ended normally, about 181 hours in total. 23 of them were longer than 3 hours.
 - About 127 hours passed without a problem between 11-24 and 12-20, then it happened twice in two days. A long quiet period does not mean it is fixed.
 - There is no fixed "freezes after X hours" pattern.
+
+## Windows, 2026-12-24 and 2026-12-25
+
+| Boot | Last trace | Uptime |
+|---|---|---|
+| 12-24 12:28 | 13:22 | 54 min |
+| 12-25 19:55 | 22:13 | 2 h 18 min |
+
+- The red LED blinked fast in both. Bugcheck code 0 in both.
+- On 12-25 the laptop was idle, about 28 minutes after a game. Charger connected, battery at 100%, GPU at 46 °C.
+- The EC counter for charge faults stayed at 4 after both. This does not rule out a charge fault, because a new count can be lost before it is saved.
+- `IDLEDISABLE` was not on in either freeze.
+- On 12-24, after about 3 hours switched off, Windows could not use the hardware clock at boot and the time was about 197 minutes behind. An informational WHEA record belongs to the same boot. It happened once, so it proves nothing.
+- These two are not included in the table below.
 
 ## How much did the GPU clock lock help on Windows?
 
